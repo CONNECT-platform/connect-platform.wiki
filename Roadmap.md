@@ -1,6 +1,4 @@
 Things to happen:
-- default value for Switches
-- inversion of control (aliasing?)
 - mongodb binding
 - firebase binding
 - amazon s3 binding
