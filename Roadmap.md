@@ -5,7 +5,6 @@ Things to happen:
   - replace the static sketch with actual videos and screenshots
 - mongodb binding
 - firebase binding
-- amazon s3 binding
 - a basic auth suite
 - a sample todolist project
 - documentation
