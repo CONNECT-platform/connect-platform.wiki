@@ -1,4 +1,8 @@
 Things to happen:
+- update project GitHub page
+  - instructions for cloning and setting up development
+  - clearer elaboration on project goals and its benefits
+  - replace the static sketch with actual videos and screenshots
 - mongodb binding
 - firebase binding
 - amazon s3 binding
